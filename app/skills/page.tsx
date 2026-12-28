@@ -90,7 +90,6 @@ export default function SkillsPage() {
                             {name: "Node.js", icon: SiNodedotjs},
                             {name: "JavaScript", icon: SiJavascript},
                             {name: "API Development", icon: FaPlug},
-                            {name: "JavaScript", icon: SiJavascript},
                         ]
                     },
                     {
